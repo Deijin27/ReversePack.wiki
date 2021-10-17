@@ -18,6 +18,6 @@ For `Pokemon.dat`:
 | Item Length | This is the length of a single pokemon, highlighting a pokemon in the hex editor tells me this is 0x30 |
 | Data Source File | This is whatever path you have pokemon.dat at on your computer |
 
-With all of this in place you should see the bits visualized:
+With all of this in place, if you click "Update Display" you should see the bits visualized:
 
 ![Bit visualization](https://i.imgur.com/1F4WIFu.png)
